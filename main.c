@@ -6,13 +6,13 @@
 #include <stdbool.h>
 #include <stdint.h>
 
-#define SEGMENT_A GPIO_NUM_25
+#define SEGMENT_A GPIO_NUM_33
 #define SEGMENT_B GPIO_NUM_21
-#define SEGMENT_C GPIO_NUM_12
-#define SEGMENT_D GPIO_NUM_14
-#define SEGMENT_E GPIO_NUM_27
-#define SEGMENT_F GPIO_NUM_26
-#define SEGMENT_G GPIO_NUM_13
+#define SEGMENT_C GPIO_NUM_14
+#define SEGMENT_D GPIO_NUM_27
+#define SEGMENT_E GPIO_NUM_26
+#define SEGMENT_F GPIO_NUM_25
+#define SEGMENT_G GPIO_NUM_12
 
 #define CATHODE_1 GPIO_NUM_22
 #define CATHODE_2 GPIO_NUM_23
