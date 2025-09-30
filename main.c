@@ -126,17 +126,17 @@ void app_main(void)
 			} else if (pause && (current_button_b == 1 && previus_button_b == 0)) {
 				pause = false;
 				up_direction = false;
-			} else if (pause && (current_button_c && previus_button_c)) {
+			} else if (pause && (current_button_c == 1 && previus_button_c == 0)) {
 				count = 0;
 			}
 		} else {
 			if (current_button_b == 1 && previus_button_b == 0)
 			{
 				pause = !pause;
-			} else if (pause && (current_button_a && previus_button_a)) {
+			} else if (pause && (current_button_a == 1 && previus_button_a == 0)) {
 				pause = false;
 				up_direction = true;
-			} else if (pause && (current_button_c && previus_button_c)) {
+			} else if (pause && (current_button_c == 1 && previus_button_c == 0)) {
 				count = 99;
 			}
 		}
